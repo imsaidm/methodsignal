@@ -1,0 +1,98 @@
+[
+  {
+    "strategy": "btc_bybit",
+    "name": "BTC Bybit Spot",
+    "project_id": 27660124,
+    "backtest_id": "a9a4aeeb03e3fd0a9af24fcbfa350cf5",
+    "results": {
+      "net_profit": 0.38663,
+      "cagr": 0.20707,
+      "max_drawdown": 0.192,
+      "sharpe": 0.696,
+      "sortino": 0.88,
+      "win_rate": 0.56,
+      "total_trades": 757,
+      "profit_loss_ratio": 1.03,
+      "avg_win": 0.0074,
+      "avg_loss": -0.0072
+    },
+    "evaluation": {
+      "cagr": {
+        "value": 0.20707,
+        "target": 0.5,
+        "passed": false
+      },
+      "max_drawdown": {
+        "value": 0.192,
+        "target": 0.2,
+        "passed": true
+      },
+      "sharpe": {
+        "value": 0.696,
+        "target": 1.4,
+        "passed": false
+      },
+      "sortino": {
+        "value": 0.88,
+        "target": 2.5,
+        "passed": false
+      },
+      "win_rate": {
+        "value": 0.56,
+        "target": 0.6,
+        "passed": false
+      },
+      "overall_score": 0.2,
+      "targets_hit": 1,
+      "total_targets": 5
+    }
+  },
+  {
+    "strategy": "eth_bybit",
+    "name": "ETH Bybit Spot",
+    "project_id": 27660127,
+    "backtest_id": "9808c4ae29dffee76dbc0dd18f782384",
+    "results": {
+      "net_profit": 0.23213999999999999,
+      "cagr": 0.12771000000000002,
+      "max_drawdown": 0.21600000000000003,
+      "sharpe": 0.31,
+      "sortino": 0.463,
+      "win_rate": 0.61,
+      "total_trades": 998,
+      "profit_loss_ratio": 0.72,
+      "avg_win": 0.006,
+      "avg_loss": -0.0084
+    },
+    "evaluation": {
+      "cagr": {
+        "value": 0.12771000000000002,
+        "target": 0.5,
+        "passed": false
+      },
+      "max_drawdown": {
+        "value": 0.21600000000000003,
+        "target": 0.2,
+        "passed": false
+      },
+      "sharpe": {
+        "value": 0.31,
+        "target": 1.4,
+        "passed": false
+      },
+      "sortino": {
+        "value": 0.463,
+        "target": 2.5,
+        "passed": false
+      },
+      "win_rate": {
+        "value": 0.61,
+        "target": 0.6,
+        "passed": true
+      },
+      "overall_score": 0.2,
+      "targets_hit": 1,
+      "total_targets": 5
+    }
+  }
+]

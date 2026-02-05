@@ -1,0 +1,163 @@
+{
+  "version": "1.0.0",
+  "created": "2026-01-21",
+  "description": "Professional Trading Strategies Configuration",
+  
+  "kpi_targets": {
+    "cagr": {
+      "value": 0.50,
+      "description": "Minimum Compound Annual Growth Rate (50%)"
+    },
+    "max_drawdown": {
+      "value": 0.20,
+      "description": "Maximum Drawdown allowed (20%)"
+    },
+    "sharpe_ratio": {
+      "value": 1.4,
+      "description": "Minimum Sharpe Ratio"
+    },
+    "sortino_ratio": {
+      "value": 2.5,
+      "description": "Minimum Sortino Ratio"
+    },
+    "win_rate": {
+      "value": 0.60,
+      "description": "Minimum Win Rate (60%)"
+    }
+  },
+  
+  "strategies": {
+    "eth_binance_spot": {
+      "name": "ETH Binance Spot",
+      "symbol": "ETHUSDT",
+      "exchange": "Binance",
+      "resolution": "Hour",
+      "class_name": "ETHBinanceSpot",
+      "file": "qc_eth_binance_spot.py",
+      "parameters": {
+        "risk_management": {
+          "take_profit_pct": 0.028,
+          "stop_loss_pct": 0.015,
+          "trailing_start": 0.012,
+          "trailing_pct": 0.005
+        },
+        "position_sizing": {
+          "strong_low_vol": 0.92,
+          "strong_med_vol": 0.65,
+          "strong_high_vol": 0.35,
+          "medium_low_vol": 0.50,
+          "medium_med_vol": 0.30
+        },
+        "entry_filters": {
+          "rsi_oversold": 32,
+          "rsi_overbought": 68,
+          "min_adx": 18,
+          "price_deviation_min": -0.012,
+          "price_deviation_max": 0.015
+        },
+        "trade_management": {
+          "min_bars_between": 1,
+          "max_hold_bars": 24
+        },
+        "volatility_thresholds": {
+          "low": 0.015,
+          "high": 0.025
+        }
+      }
+    },
+    
+    "btc_bybit_spot": {
+      "name": "BTC Bybit Spot",
+      "symbol": "BTCUSDT",
+      "exchange": "Bybit",
+      "resolution": "Hour",
+      "class_name": "BTCBybitSpot",
+      "file": "qc_btc_bybit_spot.py",
+      "parameters": {
+        "risk_management": {
+          "take_profit_pct": 0.032,
+          "stop_loss_pct": 0.018,
+          "trailing_start": 0.015,
+          "trailing_pct": 0.006
+        },
+        "position_sizing": {
+          "strong_low_vol": 0.88,
+          "strong_med_vol": 0.60,
+          "strong_high_vol": 0.32,
+          "medium_low_vol": 0.48,
+          "medium_med_vol": 0.28
+        },
+        "entry_filters": {
+          "rsi_oversold": 30,
+          "rsi_overbought": 72,
+          "min_adx": 20,
+          "price_deviation_min": -0.015,
+          "price_deviation_max": 0.018,
+          "min_volume_ratio": 0.70
+        },
+        "trade_management": {
+          "min_bars_between": 2,
+          "max_hold_bars": 36
+        },
+        "volatility_thresholds": {
+          "low": 0.012,
+          "high": 0.022
+        }
+      }
+    },
+    
+    "eth_bybit_spot": {
+      "name": "ETH Bybit Spot",
+      "symbol": "ETHUSDT",
+      "exchange": "Bybit",
+      "resolution": "Hour",
+      "class_name": "ETHBybitSpot",
+      "file": "qc_eth_bybit_spot.py",
+      "parameters": {
+        "risk_management": {
+          "take_profit_pct": 0.030,
+          "stop_loss_pct": 0.016,
+          "trailing_start": 0.013,
+          "trailing_pct": 0.005
+        },
+        "position_sizing": {
+          "strong_low_vol": 0.90,
+          "strong_med_vol": 0.62,
+          "strong_high_vol": 0.33,
+          "medium_low_vol": 0.48,
+          "medium_med_vol": 0.28
+        },
+        "entry_filters": {
+          "rsi_oversold": 31,
+          "rsi_overbought": 69,
+          "min_adx": 18,
+          "price_deviation_min": -0.013,
+          "price_deviation_max": 0.016,
+          "min_volume_ratio": 0.65
+        },
+        "trade_management": {
+          "min_bars_between": 1,
+          "max_hold_bars": 28
+        },
+        "volatility_thresholds": {
+          "low": 0.014,
+          "high": 0.024
+        }
+      }
+    }
+  },
+  
+  "backtest_settings": {
+    "start_date": "2024-02-01",
+    "end_date": "2026-01-15",
+    "initial_cash": 100000,
+    "base_currency": "USDT",
+    "warmup_hours": 250
+  },
+  
+  "notes": {
+    "btc_specific": "BTC requires wider stops and longer holding periods due to higher volatility and longer trend cycles",
+    "bybit_specific": "Bybit has 0.1% maker/taker fees, slightly wider stops recommended",
+    "optimization": "Parameters have been optimized via grid search on 2024-2025 data"
+  }
+}

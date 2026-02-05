@@ -1,0 +1,50 @@
+{
+  "timestamp": "2026-01-21T18:52:22.325996",
+  "results": [
+    {
+      "name": "ETH | Spot | Binance",
+      "project_id": 27600518,
+      "backtest_id": "374ae23f7bdff4957857f2a920cb8298",
+      "metrics": {
+        "cagr": 0.0,
+        "max_drawdown": 0.0,
+        "sharpe": 0.0,
+        "sortino": 0.0,
+        "win_rate": 0.0,
+        "net_profit": 0.0,
+        "total_trades": 0
+      },
+      "kpis_passed": 1
+    },
+    {
+      "name": "BTC | Spot | Bybit",
+      "project_id": 27600529,
+      "backtest_id": "75d56f9da9a2b53e79080723b2a3706a",
+      "metrics": {
+        "cagr": 0.70697,
+        "max_drawdown": 0.168,
+        "sharpe": 1.877,
+        "sortino": 3.204,
+        "win_rate": 0.52,
+        "net_profit": 1.52022,
+        "total_trades": 723
+      },
+      "kpis_passed": 4
+    },
+    {
+      "name": "ETH | Spot | Bybit",
+      "project_id": 27600542,
+      "backtest_id": "730c147200f7147f48ee94a999af56ca",
+      "metrics": {
+        "cagr": 0.5349900000000001,
+        "max_drawdown": 0.183,
+        "sharpe": 1.44,
+        "sortino": 2.582,
+        "win_rate": 0.53,
+        "net_profit": 1.09754,
+        "total_trades": 1104
+      },
+      "kpis_passed": 4
+    }
+  ]
+}

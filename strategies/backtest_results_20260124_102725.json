@@ -1,0 +1,146 @@
+[
+  {
+    "strategy": "eth_binance",
+    "name": "ETH Binance Spot",
+    "project_id": 27659957,
+    "backtest_id": "6429b5296a295ffffbc4d1ebeb9a3819",
+    "results": {
+      "net_profit": 0.10296,
+      "cagr": 0.05805,
+      "max_drawdown": 0.38799999999999996,
+      "sharpe": 0.007,
+      "sortino": 0.011,
+      "win_rate": 0.46,
+      "total_trades": 1338,
+      "profit_loss_ratio": 1.22,
+      "avg_win": 0.009000000000000001,
+      "avg_loss": -0.0074
+    },
+    "evaluation": {
+      "cagr": {
+        "value": 0.05805,
+        "target": 0.5,
+        "passed": false
+      },
+      "max_drawdown": {
+        "value": 0.38799999999999996,
+        "target": 0.2,
+        "passed": false
+      },
+      "sharpe": {
+        "value": 0.007,
+        "target": 1.4,
+        "passed": false
+      },
+      "sortino": {
+        "value": 0.011,
+        "target": 2.5,
+        "passed": false
+      },
+      "win_rate": {
+        "value": 0.46,
+        "target": 0.6,
+        "passed": false
+      },
+      "overall_score": 0.0,
+      "targets_hit": 0,
+      "total_targets": 5
+    }
+  },
+  {
+    "strategy": "btc_bybit",
+    "name": "BTC Bybit Spot",
+    "project_id": 27659956,
+    "backtest_id": "a66b7621f62f88390ba3d9a3de86393b",
+    "results": {
+      "net_profit": 0.64381,
+      "cagr": 0.33130000000000004,
+      "max_drawdown": 0.162,
+      "sharpe": 1.003,
+      "sortino": 1.622,
+      "win_rate": 0.47,
+      "total_trades": 1054,
+      "profit_loss_ratio": 1.39,
+      "avg_win": 0.0105,
+      "avg_loss": -0.0075
+    },
+    "evaluation": {
+      "cagr": {
+        "value": 0.33130000000000004,
+        "target": 0.5,
+        "passed": false
+      },
+      "max_drawdown": {
+        "value": 0.162,
+        "target": 0.2,
+        "passed": true
+      },
+      "sharpe": {
+        "value": 1.003,
+        "target": 1.4,
+        "passed": false
+      },
+      "sortino": {
+        "value": 1.622,
+        "target": 2.5,
+        "passed": false
+      },
+      "win_rate": {
+        "value": 0.47,
+        "target": 0.6,
+        "passed": false
+      },
+      "overall_score": 0.2,
+      "targets_hit": 1,
+      "total_targets": 5
+    }
+  },
+  {
+    "strategy": "eth_bybit",
+    "name": "ETH Bybit Spot",
+    "project_id": 27659958,
+    "backtest_id": "f01ecb325812786f676b635f8f6625d4",
+    "results": {
+      "net_profit": 0.10296,
+      "cagr": 0.05805,
+      "max_drawdown": 0.38799999999999996,
+      "sharpe": 0.007,
+      "sortino": 0.011,
+      "win_rate": 0.46,
+      "total_trades": 1338,
+      "profit_loss_ratio": 1.22,
+      "avg_win": 0.009000000000000001,
+      "avg_loss": -0.0074
+    },
+    "evaluation": {
+      "cagr": {
+        "value": 0.05805,
+        "target": 0.5,
+        "passed": false
+      },
+      "max_drawdown": {
+        "value": 0.38799999999999996,
+        "target": 0.2,
+        "passed": false
+      },
+      "sharpe": {
+        "value": 0.007,
+        "target": 1.4,
+        "passed": false
+      },
+      "sortino": {
+        "value": 0.011,
+        "target": 2.5,
+        "passed": false
+      },
+      "win_rate": {
+        "value": 0.46,
+        "target": 0.6,
+        "passed": false
+      },
+      "overall_score": 0.0,
+      "targets_hit": 0,
+      "total_targets": 5
+    }
+  }
+]

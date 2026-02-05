@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.env
+.venv/
+env.bak/
+venv.bak/
+
+# Project specific
+backtest/
+output_train/
+optimizer_log.txt
+
+# Editor directories
+.vscode/
+.idea/
+.qodo/
+.trae/
+*.swp
+*.swo
+.DS_Store
